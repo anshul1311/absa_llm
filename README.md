@@ -48,7 +48,7 @@ run, and `selected_*.json` records the settings chosen on the development split.
 Open `notebooks/run_all_colab.ipynb` in Google Colab, choose a GPU runtime and
 run it top to bottom. The first cell clones this repository and imports the
 `absa` package from `src/absa`, so the notebook is the only file you need to
-open (set `REPO_URL` in that cell to this repository's link). Results are saved to Google Drive as each configuration
+open. Results are saved to Google Drive as each configuration
 finishes, and re-running the notebook skips runs that are already complete.
 
 The results in `results/` were produced by the same package and the same

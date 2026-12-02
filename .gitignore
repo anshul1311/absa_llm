@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/cache/
+data/processed/*.jsonl
+checkpoints/*/
+logs/*.log
+.env
+
+# thesis documents and local files (not part of the code repository)
+*.docx
+*.pdf
+*.pptx
+~$*
+FINAL_SUBMISSION_CHECKLIST.md
+.DS_Store

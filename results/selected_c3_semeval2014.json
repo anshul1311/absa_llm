@@ -1,0 +1,23 @@
+{
+  "lora_r": 16,
+  "lora_learning_rate": 0.0002,
+  "selected_on": "semeval2014",
+  "trials": [
+    {
+      "lora_r": 8,
+      "lora_learning_rate": 0.0002,
+      "dev_loss": 0.29411802215792704
+    },
+    {
+      "lora_r": 16,
+      "lora_learning_rate": 0.0002,
+      "dev_loss": 0.28515988135938336
+    },
+    {
+      "lora_r": 16,
+      "lora_learning_rate": 0.0001,
+      "dev_loss": 0.3074996768823864
+    }
+  ],
+  "data_version": "v2-both-domains"
+}

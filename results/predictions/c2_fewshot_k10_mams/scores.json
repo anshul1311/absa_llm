@@ -1,0 +1,220 @@
+{
+  "run": "c2_fewshot_k10_mams",
+  "data_version": "v2-both-domains",
+  "timestamp": "2026-11-24T16:33:28",
+  "scores": {
+    "overall": {
+      "n_examples": 500,
+      "n_gold_aspects": 1336,
+      "n_pred_aspects": 1091,
+      "extraction_p": 0.6278643446379468,
+      "extraction_r": 0.5127245508982036,
+      "extraction_f1": 0.5644829007004533,
+      "polarity_micro_f1": 0.6948905109489051,
+      "polarity_macro_f1": 0.6564283747966198,
+      "polarity_per_class": {
+        "positive": 0.7816513761467889,
+        "negative": 0.7571701720841301,
+        "neutral": 0.43046357615894043
+      },
+      "polarity_support": {
+        "positive": 263,
+        "negative": 232,
+        "neutral": 190
+      },
+      "pair_p": 0.43629697525206235,
+      "pair_r": 0.3562874251497006,
+      "pair_f1": 0.392253811289658,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "multi_aspect": {
+      "n_examples": 500,
+      "n_gold_aspects": 1336,
+      "n_pred_aspects": 1091,
+      "extraction_p": 0.6278643446379468,
+      "extraction_r": 0.5127245508982036,
+      "extraction_f1": 0.5644829007004533,
+      "polarity_micro_f1": 0.6948905109489051,
+      "polarity_macro_f1": 0.6564283747966198,
+      "polarity_per_class": {
+        "positive": 0.7816513761467889,
+        "negative": 0.7571701720841301,
+        "neutral": 0.43046357615894043
+      },
+      "polarity_support": {
+        "positive": 263,
+        "negative": 232,
+        "neutral": 190
+      },
+      "pair_p": 0.43629697525206235,
+      "pair_r": 0.3562874251497006,
+      "pair_f1": 0.392253811289658,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "n_aspects_2": {
+      "n_examples": 264,
+      "n_gold_aspects": 528,
+      "n_pred_aspects": 480,
+      "extraction_p": 0.6145833333333334,
+      "extraction_r": 0.5587121212121212,
+      "extraction_f1": 0.5853174603174603,
+      "polarity_micro_f1": 0.7084745762711865,
+      "polarity_macro_f1": 0.6652817249062696,
+      "polarity_per_class": {
+        "positive": 0.772093023255814,
+        "negative": 0.7951807228915663,
+        "neutral": 0.42857142857142855
+      },
+      "polarity_support": {
+        "positive": 105,
+        "negative": 115,
+        "neutral": 75
+      },
+      "pair_p": 0.4354166666666667,
+      "pair_r": 0.3958333333333333,
+      "pair_f1": 0.41468253968253965,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "n_aspects_3": {
+      "n_examples": 173,
+      "n_gold_aspects": 519,
+      "n_pred_aspects": 401,
+      "extraction_p": 0.6658354114713217,
+      "extraction_r": 0.5144508670520231,
+      "extraction_f1": 0.5804347826086956,
+      "polarity_micro_f1": 0.6741573033707865,
+      "polarity_macro_f1": 0.6283054779040028,
+      "polarity_per_class": {
+        "positive": 0.7941176470588236,
+        "negative": 0.7255813953488373,
+        "neutral": 0.3652173913043478
+      },
+      "polarity_support": {
+        "positive": 97,
+        "negative": 92,
+        "neutral": 78
+      },
+      "pair_p": 0.4488778054862843,
+      "pair_r": 0.3468208092485549,
+      "pair_f1": 0.3913043478260869,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "n_aspects_4plus": {
+      "n_examples": 63,
+      "n_gold_aspects": 289,
+      "n_pred_aspects": 210,
+      "extraction_p": 0.5857142857142857,
+      "extraction_r": 0.42560553633217996,
+      "extraction_f1": 0.4929859719438878,
+      "polarity_micro_f1": 0.7073170731707317,
+      "polarity_macro_f1": 0.6823397445792555,
+      "polarity_per_class": {
+        "positive": 0.7777777777777778,
+        "negative": 0.711864406779661,
+        "neutral": 0.5573770491803279
+      },
+      "polarity_support": {
+        "positive": 61,
+        "negative": 25,
+        "neutral": 37
+      },
+      "pair_p": 0.4142857142857143,
+      "pair_r": 0.30103806228373703,
+      "pair_f1": 0.3486973947895792,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    }
+  },
+  "config": {
+    "generative": {
+      "model_name": "Qwen/Qwen2.5-7B-Instruct",
+      "load_in_4bit": true,
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "max_new_tokens": 128,
+      "max_prompt_tokens": 3072,
+      "temperature": 0.0,
+      "batch_size": 8,
+      "few_shot_ks": [
+        2,
+        5,
+        10
+      ],
+      "multi_aspect_exemplar_ratio": 0.5,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.0,
+      "lora_target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "lora_learning_rate": 0.0002,
+      "lora_epochs": 3,
+      "select_epoch_on_dev": true,
+      "dev_loss_max_examples": 300,
+      "lora_grid": [
+        [
+          8,
+          0.0002
+        ],
+        [
+          16,
+          0.0002
+        ],
+        [
+          16,
+          0.0001
+        ]
+      ],
+      "lora_batch_size": 4,
+      "lora_grad_accum": 4,
+      "lora_max_seq_length": 512,
+      "gradient_checkpointing": false,
+      "checkpoint_use_reentrant": true,
+      "oom_retries": 3,
+      "data_fractions": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "seed": 42,
+      "seeds": [
+        42
+      ]
+    },
+    "k": 10,
+    "seed": 42
+  },
+  "extra": {
+    "errors": {
+      "wrong_polarity": 209,
+      "aspect_missed": 528,
+      "spurious_aspect": 255,
+      "correct": 476,
+      "boundary_error": 123,
+      "hallucinated_aspect": 26
+    },
+    "n_labelled": 10,
+    "seed": 42,
+    "exemplar_uids": [
+      "mams-train-3988",
+      "mams-train-3861",
+      "mams-train-5402",
+      "mams-train-3409",
+      "mams-train-4292",
+      "mams-train-4977",
+      "mams-train-6605",
+      "mams-train-5155",
+      "mams-train-3353",
+      "mams-train-4061"
+    ]
+  }
+}

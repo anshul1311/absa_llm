@@ -1,0 +1,330 @@
+{
+  "run": "c0_roberta-base_semeval2014_s43",
+  "data_version": "v2-both-domains",
+  "timestamp": "2026-11-24T16:01:33",
+  "scores": {
+    "overall": {
+      "n_examples": 271,
+      "n_gold_aspects": 446,
+      "n_pred_aspects": 445,
+      "extraction_p": 0.8404494382022472,
+      "extraction_r": 0.8385650224215246,
+      "extraction_f1": 0.8395061728395061,
+      "polarity_micro_f1": 0.820855614973262,
+      "polarity_macro_f1": 0.7903514625736848,
+      "polarity_per_class": {
+        "positive": 0.8864864864864865,
+        "negative": 0.8425925925925927,
+        "neutral": 0.6419753086419753
+      },
+      "polarity_support": {
+        "positive": 194,
+        "negative": 110,
+        "neutral": 70
+      },
+      "pair_p": 0.6921348314606741,
+      "pair_r": 0.6905829596412556,
+      "pair_f1": 0.691358024691358,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "multi_aspect": {
+      "n_examples": 39,
+      "n_gold_aspects": 104,
+      "n_pred_aspects": 98,
+      "extraction_p": 0.8877551020408163,
+      "extraction_r": 0.8365384615384616,
+      "extraction_f1": 0.8613861386138615,
+      "polarity_micro_f1": 0.7471264367816093,
+      "polarity_macro_f1": 0.7477558839627806,
+      "polarity_per_class": {
+        "positive": 0.8214285714285715,
+        "negative": 0.7666666666666667,
+        "neutral": 0.6551724137931035
+      },
+      "polarity_support": {
+        "positive": 29,
+        "negative": 31,
+        "neutral": 27
+      },
+      "pair_p": 0.673469387755102,
+      "pair_r": 0.6346153846153846,
+      "pair_f1": 0.6534653465346534,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "single_polarity": {
+      "n_examples": 232,
+      "n_gold_aspects": 342,
+      "n_pred_aspects": 347,
+      "extraction_p": 0.8270893371757925,
+      "extraction_r": 0.8391812865497076,
+      "extraction_f1": 0.8330914368650219,
+      "polarity_micro_f1": 0.8432055749128919,
+      "polarity_macro_f1": 0.8014998094615929,
+      "polarity_per_class": {
+        "positive": 0.8980891719745222,
+        "negative": 0.8717948717948718,
+        "neutral": 0.6346153846153847
+      },
+      "polarity_support": {
+        "positive": 165,
+        "negative": 79,
+        "neutral": 43
+      },
+      "pair_p": 0.6974063400576369,
+      "pair_r": 0.7076023391812866,
+      "pair_f1": 0.702467343976778,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "domain_laptop": {
+      "n_examples": 115,
+      "n_gold_aspects": 179,
+      "n_pred_aspects": 177,
+      "extraction_p": 0.8135593220338984,
+      "extraction_r": 0.8044692737430168,
+      "extraction_f1": 0.8089887640449438,
+      "polarity_micro_f1": 0.7847222222222222,
+      "polarity_macro_f1": 0.7723739729069509,
+      "polarity_per_class": {
+        "positive": 0.8421052631578947,
+        "negative": 0.8421052631578947,
+        "neutral": 0.6329113924050633
+      },
+      "polarity_support": {
+        "positive": 61,
+        "negative": 47,
+        "neutral": 36
+      },
+      "pair_p": 0.6440677966101694,
+      "pair_r": 0.6368715083798883,
+      "pair_f1": 0.6404494382022472,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "domain_restaurant": {
+      "n_examples": 156,
+      "n_gold_aspects": 267,
+      "n_pred_aspects": 268,
+      "extraction_p": 0.8582089552238806,
+      "extraction_r": 0.8614232209737828,
+      "extraction_f1": 0.8598130841121496,
+      "polarity_micro_f1": 0.8434782608695653,
+      "polarity_macro_f1": 0.7999425387500415,
+      "polarity_per_class": {
+        "positive": 0.90625,
+        "negative": 0.8429752066115702,
+        "neutral": 0.6506024096385542
+      },
+      "polarity_support": {
+        "positive": 133,
+        "negative": 63,
+        "neutral": 34
+      },
+      "pair_p": 0.7238805970149254,
+      "pair_r": 0.7265917602996255,
+      "pair_f1": 0.7252336448598131,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "n_aspects_1": {
+      "n_examples": 156,
+      "n_gold_aspects": 156,
+      "n_pred_aspects": 174,
+      "extraction_p": 0.764367816091954,
+      "extraction_r": 0.8525641025641025,
+      "extraction_f1": 0.806060606060606,
+      "polarity_micro_f1": 0.9022556390977443,
+      "polarity_macro_f1": 0.8403837101513538,
+      "polarity_per_class": {
+        "positive": 0.927536231884058,
+        "negative": 0.9484536082474228,
+        "neutral": 0.6451612903225806
+      },
+      "polarity_support": {
+        "positive": 71,
+        "negative": 49,
+        "neutral": 13
+      },
+      "pair_p": 0.6896551724137931,
+      "pair_r": 0.7692307692307693,
+      "pair_f1": 0.7272727272727274,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "n_aspects_2": {
+      "n_examples": 71,
+      "n_gold_aspects": 142,
+      "n_pred_aspects": 141,
+      "extraction_p": 0.8723404255319149,
+      "extraction_r": 0.8661971830985915,
+      "extraction_f1": 0.8692579505300354,
+      "polarity_micro_f1": 0.7886178861788617,
+      "polarity_macro_f1": 0.7666666666666666,
+      "polarity_per_class": {
+        "positive": 0.8666666666666667,
+        "negative": 0.7666666666666667,
+        "neutral": 0.6666666666666666
+      },
+      "polarity_support": {
+        "positive": 63,
+        "negative": 30,
+        "neutral": 30
+      },
+      "pair_p": 0.6879432624113475,
+      "pair_r": 0.6830985915492958,
+      "pair_f1": 0.6855123674911661,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "n_aspects_3": {
+      "n_examples": 32,
+      "n_gold_aspects": 96,
+      "n_pred_aspects": 86,
+      "extraction_p": 0.9069767441860465,
+      "extraction_r": 0.8125,
+      "extraction_f1": 0.8571428571428572,
+      "polarity_micro_f1": 0.7307692307692306,
+      "polarity_macro_f1": 0.7066680192060594,
+      "polarity_per_class": {
+        "positive": 0.8333333333333333,
+        "negative": 0.6451612903225806,
+        "neutral": 0.6415094339622641
+      },
+      "polarity_support": {
+        "positive": 39,
+        "negative": 15,
+        "neutral": 24
+      },
+      "pair_p": 0.6744186046511628,
+      "pair_r": 0.6041666666666666,
+      "pair_f1": 0.6373626373626373,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    },
+    "n_aspects_4plus": {
+      "n_examples": 12,
+      "n_gold_aspects": 52,
+      "n_pred_aspects": 44,
+      "extraction_p": 0.9090909090909091,
+      "extraction_r": 0.7692307692307693,
+      "extraction_f1": 0.8333333333333333,
+      "polarity_micro_f1": 0.825,
+      "polarity_macro_f1": 0.7523809523809524,
+      "polarity_per_class": {
+        "positive": 0.9,
+        "negative": 0.8571428571428571,
+        "neutral": 0.5
+      },
+      "polarity_support": {
+        "positive": 21,
+        "negative": 16,
+        "neutral": 3
+      },
+      "pair_p": 0.75,
+      "pair_r": 0.6346153846153846,
+      "pair_f1": 0.6875,
+      "parse_failure_rate": 0.0,
+      "n_parse_failures": 0
+    }
+  },
+  "config": {
+    "model": "roberta-base",
+    "baseline": {
+      "model_names": [
+        "bert-base-cased",
+        "roberta-base"
+      ],
+      "learning_rate": 3e-05,
+      "learning_rates": [
+        2e-05,
+        3e-05,
+        5e-05
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "epochs": 8,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "polarity_loss_weight": 1.0,
+      "seed": 43
+    },
+    "seed": 43
+  },
+  "extra": {
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.3208460951006258,
+        "dev_pair_f1": 0.5951346655082537,
+        "dev_ate_f1": 0.7028670721112076,
+        "selected": false
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.666221773856646,
+        "dev_pair_f1": 0.6450809464508095,
+        "dev_ate_f1": 0.7837276878372769,
+        "selected": false
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4186484706285712,
+        "dev_pair_f1": 0.695257731958763,
+        "dev_ate_f1": 0.8156701030927834,
+        "selected": false
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.250575111235504,
+        "dev_pair_f1": 0.701363073110285,
+        "dev_ate_f1": 0.8302354399008673,
+        "selected": false
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.16264932689728676,
+        "dev_pair_f1": 0.7097571016879375,
+        "dev_ate_f1": 0.8373816385343763,
+        "selected": false
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.10736570179510813,
+        "dev_pair_f1": 0.7138047138047139,
+        "dev_ate_f1": 0.8375420875420875,
+        "selected": false
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07811163253961252,
+        "dev_pair_f1": 0.7150127226463104,
+        "dev_ate_f1": 0.8422391857506362,
+        "selected": false
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.05847715320936465,
+        "dev_pair_f1": 0.7163179916317991,
+        "dev_ate_f1": 0.8435146443514644,
+        "selected": true
+      }
+    ],
+    "errors": {
+      "correct": 304,
+      "aspect_missed": 37,
+      "spurious_aspect": 42,
+      "wrong_polarity": 65,
+      "boundary_error": 30
+    },
+    "seed": 43,
+    "n_labelled": 2459,
+    "selected_learning_rate": 3e-05
+  }
+}

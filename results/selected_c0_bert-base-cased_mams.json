@@ -1,0 +1,18 @@
+{
+  "learning_rate": 5e-05,
+  "trials": [
+    {
+      "learning_rate": 2e-05,
+      "dev_pair_f1": 0.6453720508166969
+    },
+    {
+      "learning_rate": 3e-05,
+      "dev_pair_f1": 0.6443725278676735
+    },
+    {
+      "learning_rate": 5e-05,
+      "dev_pair_f1": 0.65426944971537
+    }
+  ],
+  "data_version": "v2-both-domains"
+}

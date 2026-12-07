@@ -43,20 +43,20 @@ run, and `selected_*.json` records the settings chosen on the development split.
 
 ## How to reproduce
 
-### Option A: Google Colab notebook (recommended)
+### Option A: JarvisLabs notebook (recommended)
 
-Open `notebooks/run_all_colab.ipynb` in Google Colab, choose a GPU runtime and
-run it top to bottom. The first cell clones this repository and imports the
-`absa` package from `src/absa`, so the notebook is the only file you need to
-open. Results are saved to Google Drive as each configuration
-finishes, and re-running the notebook skips runs that are already complete.
+`run_all_jupyter_jarvis.ipynb` is the notebook used for the final runs on a
+JarvisLabs NVIDIA A100 40 GB GPU instance. It is self-contained: the whole
+`absa` package (the same code as `src/absa`) and its tests are embedded in the
+first code cell, so it is the only file you need to upload to a JarvisLabs (or
+any Jupyter) GPU instance. Run it top to bottom. Results are written to
+`absa_llm/results` next to the notebook, and re-running skips configurations
+that are already complete.
 
-The results in `results/` were produced by the same package and the same
-experiment steps on an NVIDIA A100 40 GB GPU server. With that much memory
-gradient checkpointing was off and LoRA used batch 4 with accumulation 4; the
-effective batch is 16 either way, so the training is the same as on a T4, just
-faster. On an A100 the full study (26 runs plus dev-split
-selection) takes a few hours; on a free T4 it needs several sessions.
+On a GPU with 35 GB or more, the notebook turns gradient checkpointing off and
+uses LoRA batch 4 with accumulation 4. The effective batch is 16 either way, so
+the training is the same as on a 16 GB T4, just faster. On an A100 the full
+study (26 runs plus dev-split selection) takes a few hours.
 
 ### Option B: command line
 
@@ -108,6 +108,7 @@ Every setting was chosen on the development split, never on the test split.
 
 ```
 absa_llm/
+├── run_all_jupyter_jarvis.ipynb   JarvisLabs notebook, self-contained runner
 ├── src/absa/
 │   ├── config.py          all settings
 │   ├── serialization.py   target string format and parser
@@ -120,7 +121,6 @@ absa_llm/
 │   ├── analysis.py        figures and tables
 │   ├── utils.py           seeds, logging, run persistence
 │   └── pipeline.py        end-to-end runners and CLI
-├── notebooks/             run_all_colab.ipynb, the single-file runner
 ├── tests/                 unit tests (no GPU, no network)
 ├── results/               final results, predictions and selected settings
 └── download_data.py       dataset download helper

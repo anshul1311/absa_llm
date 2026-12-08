@@ -53,6 +53,15 @@ any Jupyter) GPU instance. Run it top to bottom. Results are written to
 `absa_llm/results` next to the notebook, and re-running skips configurations
 that are already complete.
 
+The notebook has a `RETRAIN` switch in step 4:
+
+- `RETRAIN = False` (default): the saved results of the thesis run are
+  downloaded from this repository and nothing is retrained, so a fresh run
+  reproduces the thesis tables exactly (section 10 of the notebook).
+- `RETRAIN = True`: all 26 configurations are trained and evaluated from
+  scratch on a GPU. The numbers come out very close to the thesis but not
+  identical, because GPU training is not bit-for-bit repeatable.
+
 On a GPU with 35 GB or more, the notebook turns gradient checkpointing off and
 uses LoRA batch 4 with accumulation 4. The effective batch is 16 either way, so
 the training is the same as on a 16 GB T4, just faster. On an A100 the full

@@ -228,7 +228,7 @@ def main(argv=None) -> int:
     if not args.raw_only:
         summarise()
 
-    print("\nDone. Next: notebook 02 to train the C0 baselines.")
+    print("\nDone. Next: python3 -m absa.pipeline prepare, or run the JarvisLabs notebook.")
     return 0
 
 

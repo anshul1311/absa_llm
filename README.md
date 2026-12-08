@@ -60,8 +60,6 @@ study (26 runs plus dev-split selection) takes a few hours.
 
 ### Option B: command line
 
-Tested with Python 3.10.
-
 ```bash
 python3 -m pip install -r requirements.txt
 export PYTHONPATH=src                          # run from the repository root

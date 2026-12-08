@@ -99,8 +99,10 @@ Every setting was chosen on the development split, never on the test split.
   reused for MAMS. Each run trains for up to 3 epochs and keeps the epoch with
   the lowest loss on 300 development examples. The chosen setting was rank 16,
   learning rate 2e-4.
-- **Statistics:** paired bootstrap tests (500 resamples) against each RoBERTa
-  seed, plus 95 % bootstrap confidence intervals (`absa.stats`).
+- **Statistics:** paired bootstrap tests (500 resamples, bootstrap seed 1)
+  against each of the three RoBERTa seeds, plus 95 % bootstrap confidence
+  intervals (`absa.stats`). Section 10 of the notebook reproduces Table 4.5 of
+  the thesis exactly from the saved predictions in `results/`.
 
 ---
 

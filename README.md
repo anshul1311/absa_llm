@@ -45,7 +45,7 @@ run, and `selected_*.json` records the settings chosen on the development split.
 
 ### Option A: JarvisLabs notebook (recommended)
 
-`run_all_jupyter_jarvis.ipynb` is the notebook used for the final runs on a
+`notebook/run_all_jupyter_jarvis.ipynb` is the notebook used for the final runs on a
 JarvisLabs NVIDIA A100 40 GB GPU instance. It is self-contained: the whole
 `absa` package (the same code as `src/absa`) and its tests are embedded in the
 first code cell, so it is the only file you need to upload to a JarvisLabs (or
@@ -119,7 +119,8 @@ Every setting was chosen on the development split, never on the test split.
 
 ```
 absa_llm/
-├── run_all_jupyter_jarvis.ipynb   JarvisLabs notebook, self-contained runner
+├── notebook/
+│   └── run_all_jupyter_jarvis.ipynb   JarvisLabs notebook, self-contained runner
 ├── src/absa/
 │   ├── config.py          all settings
 │   ├── serialization.py   target string format and parser

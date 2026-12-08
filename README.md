@@ -60,6 +60,8 @@ study (26 runs plus dev-split selection) takes a few hours.
 
 ### Option B: command line
 
+Tested with Python 3.10.
+
 ```bash
 python3 -m pip install -r requirements.txt
 export PYTHONPATH=src                          # run from the repository root
@@ -123,7 +125,10 @@ absa_llm/
 │   └── pipeline.py        end-to-end runners and CLI
 ├── tests/                 unit tests (no GPU, no network)
 ├── results/               final results, predictions and selected settings
-└── download_data.py       dataset download helper
+├── data/processed/        pre-processed records (filled when the pipeline runs)
+├── download_data.py       dataset download helper
+├── requirements.txt       Python dependencies
+└── README.md              this file
 ```
 
 ---
